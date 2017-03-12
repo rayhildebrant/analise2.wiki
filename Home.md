@@ -13,5 +13,5 @@ continuar comprando. Alem disso, o sistema também apresentará artefatos que po
 ajudar ainda mais o usuário, como relatórios e gráficos. Para inserir os débitos, o
 usuário tem a opção de adiciona-los através do código de barras da nota fiscal, capturado
 pela câmera do dispositivo, ou manualmente pelo usuário.
-
+![PROTOTIPO](https://1drv.ms/i/s!AqpSSfAtes1RhQarw1ypjCzm-RjP)
 
