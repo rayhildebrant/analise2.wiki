@@ -13,6 +13,16 @@ continuar comprando. Alem disso, o sistema também apresentará artefatos que po
 ajudar ainda mais o usuário, como relatórios e gráficos. Para inserir os débitos, o
 usuário tem a opção de adiciona-los através do código de barras da nota fiscal, capturado
 pela câmera do dispositivo, ou manualmente pelo usuário.
-
+# Prototipos
 ![PROTOTIPO](http://i66.tinypic.com/214p374.jpg)
+
+# Casos de uso
+![PROTOTIPO](http://i68.tinypic.com/2u8kkuh.jpg)
+
+## Especificação - UC adicionar despesa
+![PROTOTIPO](http://i66.tinypic.com/xdrp5l.jpg)
+
+# Diagrama de atividades
+![PROTOTIPO](http://i65.tinypic.com/zxa53l.jpg)
+
 
