@@ -25,4 +25,5 @@ pela câmera do dispositivo, ou manualmente pelo usuário.
 # Diagrama de atividades
 ![PROTOTIPO](http://i65.tinypic.com/zxa53l.jpg)
 
-
+# Diagrama de classes
+![PROTOTIPO](http://i66.tinypic.com/200s3df.jpg)
