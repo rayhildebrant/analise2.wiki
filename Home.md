@@ -35,3 +35,6 @@ pela câmera do dispositivo, ou manualmente pelo usuário.
 
 # Diagrama de implantação
 ![PROTOTIPO](http://i63.tinypic.com/34dlzbp.jpg)
+
+# Modelo de entidade e relacionamento
+![PROTOTIPO](http://i65.tinypic.com/29ym3o1.jpg)
