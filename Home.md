@@ -16,8 +16,11 @@ pela câmera do dispositivo, ou manualmente.
 # Prototipos
 ![PROTOTIPO](http://i66.tinypic.com/214p374.jpg)
 
-# Casos de Uso
+# Caso de Uso - Geral
 ![PROTOTIPO](http://i66.tinypic.com/fm11lg.jpg)
+
+# Caso de Uso - Adicionar despesa
+![PROTOTIPO](http://i65.tinypic.com/svmhd2.jpg)
 
 ## Especificação - UC Adicionar Despesa
 ![PROTOTIPO](http://i66.tinypic.com/xdrp5l.jpg)
