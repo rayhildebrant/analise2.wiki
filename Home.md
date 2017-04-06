@@ -5,7 +5,7 @@ rápida e fácil. O aplicativo irá fornecer uma visualização organizada e int
 através de relatórios e gráficos, todas as despesas cadastradas, dando uma visão 
 geral de sua situação financeira. O sistema é voltado ao público em
 geral que necessita de uma ferramenta que o ajude no gerenciamento de gastos, e
-de quanto dinheiro tem disponível.
+de quanto dinheiro tem disponível.  
 A ideia do sistema é de evitar que o "usuário gaste mais do que tem". Para isso,
 o sistema irá mostrar ao mesmo todos os débitos referentes ao mês atual, dos últimos
 12 meses e dos próximos meses, se houver, informando por referência se ele pode
