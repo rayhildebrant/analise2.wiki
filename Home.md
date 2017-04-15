@@ -22,6 +22,9 @@ pela câmera do dispositivo, ou manualmente.
 # Caso de Uso - Adicionar despesa
 ![PROTOTIPO](http://i66.tinypic.com/2mgmt08.jpg)
 
+# Diagrama de sequencia - Adicionar despesa
+![PROTOTIPO](http://i63.tinypic.com/2r4isuu.jpg)
+
 ## Especificação - UC Adicionar Despesa
 ![PROTOTIPO](http://i66.tinypic.com/xdrp5l.jpg)
 
