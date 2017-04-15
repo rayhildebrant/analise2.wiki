@@ -44,4 +44,4 @@ pela câmera do dispositivo, ou manualmente.
 ![PROTOTIPO](http://i63.tinypic.com/34dlzbp.jpg)
 
 # Modelo de Entidade e Relacionamento
-![PROTOTIPO](http://i65.tinypic.com/29ym3o1.jpg)
+![PROTOTIPO](http://i66.tinypic.com/zx2xqv.jpg)
