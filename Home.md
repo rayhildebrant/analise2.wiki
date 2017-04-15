@@ -14,7 +14,8 @@ ajudá-lo ainda mais, como relatórios e gráficos. Para inserir os débitos, o
 usuário tem a opção de adicioná-los através do código de barras da nota fiscal, capturado
 pela câmera do dispositivo, ou manualmente.
 # Prototipos
-![PROTOTIPO](http://i66.tinypic.com/214p374.jpg)
+![PROTOTIPO](http://i67.tinypic.com/2i7o30g.jpg)
+![PROTOTIPO](http://i66.tinypic.com/348sio7.jpg)
 
 # Caso de Uso - Geral
 ![PROTOTIPO](http://i66.tinypic.com/fm11lg.jpg)
