@@ -30,7 +30,7 @@ pela câmera do dispositivo, ou manualmente.
 ![PROTOTIPO](http://i63.tinypic.com/2r4isuu.jpg)
 
 ## Especificação - UC Adicionar Despesa
-![PROTOTIPO](http://i66.tinypic.com/xdrp5l.jpg)
+![PROTOTIPO](http://i63.tinypic.com/14vmf4p.png)
 
 # Diagrama de Atividades
 ![PROTOTIPO](http://i65.tinypic.com/zxa53l.jpg)
