@@ -48,3 +48,7 @@ pela câmera do dispositivo, ou manualmente.
 
 # Modelo de Entidade e Relacionamento
 ![PROTOTIPO](http://i66.tinypic.com/zx2xqv.jpg)
+
+# Diagrama de Estrutura Composta
+![PROTOTIPO](http://i63.tinypic.com/315zn92.jpg)
+
