@@ -36,7 +36,7 @@ pela câmera do dispositivo, ou manualmente.
 ![PROTOTIPO](http://i65.tinypic.com/zxa53l.jpg)
 
 # Diagrama de Classes
-![PROTOTIPO](http://i67.tinypic.com/9ibvci.jpg)
+![PROTOTIPO](http://i68.tinypic.com/5bxzr8.png)
 ![PROTOTIPO](http://i67.tinypic.com/2iw0vnb.jpg)
 ![PROTOTIPO](http://i63.tinypic.com/1zfsuv9.jpg)
 
